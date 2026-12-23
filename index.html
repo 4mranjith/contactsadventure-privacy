@@ -30,9 +30,10 @@
   <li><strong>Notification address (push token)</strong> — only if friend alerts are on, we store a token that lets Firebase Cloud Messaging deliver notifications to your device, together with your phone number, your on/off choice and the time it was last updated.</li>
   <li><strong>Diagnostics &amp; usage</strong> — crash reports (Firebase Crashlytics) and basic usage/analytics events (Firebase Analytics), used to keep the app stable and improve it.</li>
   <li><strong>Advertising identifiers</strong> — the app shows ads via Google AdMob, which uses your device's advertising ID to serve and measure ads.</li>
-  <li><strong>Purchase information</strong> — if you buy the ad-removal upgrade, the purchase is processed entirely by Google Play Billing; we only receive confirmation that you own the upgrade, not your payment details.</li>
+  <li><strong>Purchase information</strong> — if you buy the ad-removal upgrade, the purchase is processed entirely by Google Play Billing; we only receive confirmation that you own the upgrade, not your payment details. Firebase Analytics also records that a purchase was made.</li>
+  <li><strong>Messages you send us</strong> — what you write in Feedback, Contact us or Feature request, with your phone number and, for some forms, your phone model and app version, so we can reply and fix problems.</li>
 </ul>
-<p>The app does <strong>not</strong> collect your precise location, and does not access your camera, photos, or microphone.</p>
+<p>The app does <strong>not</strong> collect your precise location (Google AdMob and Firebase Analytics may estimate your approximate location from your IP address), and does not access your camera, photos, or microphone.</p>
 
 <h2>Friend alerts</h2>
 <p>Friend alerts tell you when a friend has your number saved. An alert is sent only when <strong>all</strong> of these are true: you and the friend both have each other's number saved, the friend has agreed to friend alerts, and you have friend alerts on. To check this, our server compares your number with the contacts other users have uploaded.</p>
@@ -59,7 +60,7 @@
 <p>We share data only with the service providers needed to run the app: Google Firebase (hosting, auth, database, notifications, analytics, crash reporting), Google AdMob (advertising), and Google Play Billing (purchases). We do not sell personal data. As described above, the specific name you saved a mutual contact under is shared with that contact when they look up your number, and vice versa — this is the app's core, disclosed function, not incidental sharing. If friend alerts are on, a mutual contact may also be told that you have them saved, as described under "Friend alerts".</p>
 
 <h2>Data retention &amp; deletion</h2>
-<p>Your uploaded contacts and account data are retained while your account is active. Your push token is kept only while friend alerts are on. You can delete your account and all associated data at any time from within the app (Settings → Delete Account). You can also contact <strong>ranjithstar256@gmail.com</strong> to request deletion.</p>
+<p>Your uploaded contacts and account data are retained while your account is active. Your push token is kept only while friend alerts are on. You can delete your account, uploaded contacts and push token at any time from within the app (Settings → Delete Account). After that we keep only your phone number with the deletion date and a small usage count, to prevent abuse, and any messages you sent us, until you ask us to erase them. See <a href="account-delete.html">Delete your account</a>. You can also contact <strong>ranjithstar256@gmail.com</strong> to request deletion.</p>
 
 <h2>Children</h2>
 <p>How Friends Saved My Number is not directed to children under 13, and we do not knowingly collect data from them.</p>
